@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T14:59Z",
+  "fetched_at": "2026-12-13T13:44Z",
   "source": "Yahoo Finance (free, no API key)",
   "prices": {
     "brent": {
@@ -57,7 +57,7 @@
           "value": 83.04
         }
       ],
-      "fetched_at": "2026-12-12T14:59Z"
+      "fetched_at": "2026-12-13T13:44Z"
     },
     "wti": {
       "symbol": "CL=F",
@@ -76,6 +76,14 @@
         {
           "date": "Jan-26",
           "value": 65.21
+        },
+        {
+          "date": "Feb-26",
+          "value": 67.02
+        },
+        {
+          "date": "Mar-26",
+          "value": 101.38
         },
         {
           "date": "Apr-26",
@@ -106,6 +114,10 @@
           "value": 104.12
         },
         {
+          "date": "Nov-26",
+          "value": 82.4
+        },
+        {
           "date": "Dec-26",
           "value": 77.2
         },
@@ -114,7 +126,7 @@
           "value": 77.2
         }
       ],
-      "fetched_at": "2026-12-12T14:59Z"
+      "fetched_at": "2026-12-13T13:44Z"
     },
     "gold": {
       "symbol": "GC=F",
@@ -133,6 +145,14 @@
         {
           "date": "Jan-26",
           "value": 4745.1
+        },
+        {
+          "date": "Feb-26",
+          "value": 5247.9
+        },
+        {
+          "date": "Mar-26",
+          "value": 4647.6
         },
         {
           "date": "Apr-26",
@@ -163,6 +183,10 @@
           "value": 3898.9
         },
         {
+          "date": "Nov-26",
+          "value": 3665.8
+        },
+        {
           "date": "Dec-26",
           "value": 3743.7
         },
@@ -171,7 +195,7 @@
           "value": 3743.7
         }
       ],
-      "fetched_at": "2026-12-12T14:59Z"
+      "fetched_at": "2026-12-13T13:44Z"
     },
     "inr": {
       "symbol": "USDINR=X",
@@ -179,8 +203,8 @@
       "unit": "INR per USD",
       "india_impact": "higher_is_bearish_for_india",
       "current_value": 92.42,
-      "change_from_prev": -0.33,
-      "direction": "down",
+      "change_from_prev": 0.04,
+      "direction": "up",
       "signal": "bearish",
       "series": [
         {
@@ -233,14 +257,14 @@
         },
         {
           "date": "Dec-26",
-          "value": 92.75
+          "value": 92.38
         },
         {
           "date": "Dec-26",
           "value": 92.42
         }
       ],
-      "fetched_at": "2026-12-12T14:59Z"
+      "fetched_at": "2026-12-13T13:44Z"
     },
     "ovx": {
       "symbol": "^OVX",
@@ -309,7 +333,7 @@
           "value": 40.02
         }
       ],
-      "fetched_at": "2026-12-12T14:59Z"
+      "fetched_at": "2026-12-13T13:44Z"
     }
   },
   "india_oil_alert": {

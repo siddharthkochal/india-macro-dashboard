@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T07:05Z",
+  "fetched_at": "2027-01-01T07:28Z",
   "source": "Yahoo Finance (free, no API key)",
   "prices": {
     "brent": {
@@ -7,9 +7,9 @@
       "name": "Brent Crude",
       "unit": "USD/barrel",
       "india_impact": "high_negative_if_above_85",
-      "current_value": 87.54,
-      "change_from_prev": 0.51,
-      "direction": "up",
+      "current_value": 90.26,
+      "change_from_prev": -0.07,
+      "direction": "down",
       "signal": "bearish",
       "series": [
         {
@@ -50,24 +50,24 @@
         },
         {
           "date": "Dec-26",
-          "value": 87.03
+          "value": 90.33
         },
         {
           "date": "Dec-26",
-          "value": 87.54
+          "value": 90.26
         }
       ],
-      "fetched_at": "2026-12-31T07:05Z"
+      "fetched_at": "2027-01-01T07:28Z"
     },
     "wti": {
       "symbol": "CL=F",
       "name": "WTI Crude",
       "unit": "USD/barrel",
       "india_impact": "high_negative_if_above_80",
-      "current_value": 79.39,
-      "change_from_prev": 3.03,
-      "direction": "up",
-      "signal": "neutral",
+      "current_value": 80.64,
+      "change_from_prev": -0.23,
+      "direction": "down",
+      "signal": "bearish",
       "series": [
         {
           "date": "Dec-25",
@@ -107,23 +107,23 @@
         },
         {
           "date": "Dec-26",
-          "value": 76.36
+          "value": 80.87
         },
         {
           "date": "Dec-26",
-          "value": 79.39
+          "value": 80.64
         }
       ],
-      "fetched_at": "2026-12-31T07:05Z"
+      "fetched_at": "2027-01-01T07:28Z"
     },
     "gold": {
       "symbol": "GC=F",
       "name": "Gold",
       "unit": "USD/troy oz",
       "india_impact": "negative_via_import_demand",
-      "current_value": 3576.1,
-      "change_from_prev": 42.5,
-      "direction": "up",
+      "current_value": 3588.9,
+      "change_from_prev": -7.8,
+      "direction": "down",
       "signal": "bearish",
       "series": [
         {
@@ -164,22 +164,22 @@
         },
         {
           "date": "Dec-26",
-          "value": 3533.6
+          "value": 3596.7
         },
         {
           "date": "Dec-26",
-          "value": 3576.1
+          "value": 3588.9
         }
       ],
-      "fetched_at": "2026-12-31T07:05Z"
+      "fetched_at": "2027-01-01T07:28Z"
     },
     "inr": {
       "symbol": "USDINR=X",
       "name": "USD/INR",
       "unit": "INR per USD",
       "india_impact": "higher_is_bearish_for_india",
-      "current_value": 93.76,
-      "change_from_prev": 0.19,
+      "current_value": 93.69,
+      "change_from_prev": 0.01,
       "direction": "up",
       "signal": "bearish",
       "series": [
@@ -233,24 +233,24 @@
         },
         {
           "date": "Dec-26",
-          "value": 93.57
+          "value": 93.68
         },
         {
-          "date": "Dec-26",
-          "value": 93.76
+          "date": "Jan-27",
+          "value": 93.69
         }
       ],
-      "fetched_at": "2026-12-31T07:05Z"
+      "fetched_at": "2027-01-01T07:28Z"
     },
     "ovx": {
       "symbol": "^OVX",
       "name": "CBOE Oil Volatility",
       "unit": "index",
       "india_impact": "above_40_signals_supply_risk",
-      "current_value": 39.85,
+      "current_value": 44.85,
       "change_from_prev": 0.0,
       "direction": "flat",
-      "signal": "neutral",
+      "signal": "bearish",
       "series": [
         {
           "date": "Dec-25",
@@ -302,24 +302,25 @@
         },
         {
           "date": "Dec-26",
-          "value": 39.85
+          "value": 44.85
         },
         {
           "date": "Dec-26",
-          "value": 39.85
+          "value": 44.85
         }
       ],
-      "fetched_at": "2026-12-31T07:05Z"
+      "fetched_at": "2027-01-01T07:28Z"
     }
   },
   "india_oil_alert": {
     "severity": "warning",
     "alerts": [
-      "Brent at $88/barrel \u2014 above India comfort zone ($65\u201385)",
-      "USD/INR at 93.76 \u2014 weak rupee amplifies oil import cost in INR terms"
+      "Brent at $90/barrel \u2014 above India comfort zone ($65\u201385)",
+      "Oil volatility index (OVX) at 45 \u2014 elevated supply disruption risk (Strait of Hormuz?)",
+      "USD/INR at 93.69 \u2014 weak rupee amplifies oil import cost in INR terms"
     ],
-    "brent": 87.54,
-    "inr": 93.76,
-    "ovx": 39.85
+    "brent": 90.26,
+    "inr": 93.69,
+    "ovx": 44.85
   }
 }

@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-31T07:05Z",
+  "fetched_at": "2027-01-01T07:28Z",
   "source": "https://spectator-index.com/api/rss",
-  "error": "HTTP Error 404: Not Found",
+  "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>",
   "india_headlines": [],
   "all_recent_headlines": [],
   "oil_signals": {}

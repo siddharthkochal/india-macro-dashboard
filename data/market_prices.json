@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T07:28Z",
+  "fetched_at": "2027-01-02T06:57Z",
   "source": "Yahoo Finance (free, no API key)",
   "prices": {
     "brent": {
@@ -57,7 +57,7 @@
           "value": 90.26
         }
       ],
-      "fetched_at": "2027-01-01T07:28Z"
+      "fetched_at": "2027-01-02T06:57Z"
     },
     "wti": {
       "symbol": "CL=F",
@@ -114,7 +114,7 @@
           "value": 80.64
         }
       ],
-      "fetched_at": "2027-01-01T07:28Z"
+      "fetched_at": "2027-01-02T06:57Z"
     },
     "gold": {
       "symbol": "GC=F",
@@ -171,16 +171,16 @@
           "value": 3588.9
         }
       ],
-      "fetched_at": "2027-01-01T07:28Z"
+      "fetched_at": "2027-01-02T06:57Z"
     },
     "inr": {
       "symbol": "USDINR=X",
       "name": "USD/INR",
       "unit": "INR per USD",
       "india_impact": "higher_is_bearish_for_india",
-      "current_value": 93.69,
-      "change_from_prev": 0.01,
-      "direction": "up",
+      "current_value": 93.55,
+      "change_from_prev": -0.13,
+      "direction": "down",
       "signal": "bearish",
       "series": [
         {
@@ -237,10 +237,10 @@
         },
         {
           "date": "Jan-27",
-          "value": 93.69
+          "value": 93.55
         }
       ],
-      "fetched_at": "2027-01-01T07:28Z"
+      "fetched_at": "2027-01-02T06:57Z"
     },
     "ovx": {
       "symbol": "^OVX",
@@ -309,7 +309,7 @@
           "value": 44.85
         }
       ],
-      "fetched_at": "2027-01-01T07:28Z"
+      "fetched_at": "2027-01-02T06:57Z"
     }
   },
   "india_oil_alert": {
@@ -317,10 +317,10 @@
     "alerts": [
       "Brent at $90/barrel \u2014 above India comfort zone ($65\u201385)",
       "Oil volatility index (OVX) at 45 \u2014 elevated supply disruption risk (Strait of Hormuz?)",
-      "USD/INR at 93.69 \u2014 weak rupee amplifies oil import cost in INR terms"
+      "USD/INR at 93.55 \u2014 weak rupee amplifies oil import cost in INR terms"
     ],
     "brent": 90.26,
-    "inr": 93.69,
+    "inr": 93.55,
     "ovx": 44.85
   }
 }
